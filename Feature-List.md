@@ -15,7 +15,7 @@ Yelp is a site that business owners can list and show customer reviews to potent
 * User who listed business can edit/delete business in the site.
 
 ## Review
-* Anyone goes to Yelp can see reviews for each business.
+* Anyone goes to Eat! can see reviews for each business.
 * Only signed in user can write reviews.
 * Only user who wrote review can edit/delete reviews.
 
