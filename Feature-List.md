@@ -1,4 +1,6 @@
-Feature List
+# Feature List
+
+Yelp is a site that business owners can list and show customer reviews to potential customers.
 
 ## Users Log In/Log out/Sign up
 
