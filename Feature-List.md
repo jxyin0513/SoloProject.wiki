@@ -19,3 +19,5 @@ Yelp is a site that business owners can list and show customer reviews to potent
 * Only signed in user can write reviews.
 * Only user who wrote review can edit/delete reviews.
 
+## ReadMe
+* Instruction of how this site works.
