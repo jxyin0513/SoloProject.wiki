@@ -1,1 +1,1 @@
-Welcome to the SoloProject wiki!
+# Welcome to the SoloProject wiki!
