@@ -10,9 +10,9 @@ Eat! is a site that business owners can introduce their restaurants to potential
 
 
 ## Business Listing
-* Only signed up users can list their business onto the site.
-* Users can introduce their business to show details of business.
-* User who listed business can edit/delete business in the site.
+* Only signed up users can list their business onto the site, and introduce to potential customers.
+* Anyone who goes to this site can look up the businesses they are interested in.
+* User who listed business can edit/delete business info in the site.
 
 ## Review
 * Anyone goes to Eat! can see reviews for each business.
