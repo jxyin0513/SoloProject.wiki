@@ -1,6 +1,6 @@
 # Feature List
 
-Yelp is a site that business owners can list and show customer reviews to potential customers.
+Eat! is a site that business owners can introduce their restaurants to potential customers, and show customer reviews.
 
 ## Users Log In/Log out/Sign up
 
@@ -11,7 +11,7 @@ Yelp is a site that business owners can list and show customer reviews to potent
 
 ## Business Listing
 * Only signed up users can list their business onto the site.
-* Users can list their business to show details of business.
+* Users can introduce their business to show details of business.
 * User who listed business can edit/delete business in the site.
 
 ## Review
