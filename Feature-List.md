@@ -15,7 +15,7 @@ Eat! is a site that business owners can introduce their restaurants to potential
 * User who listed business can edit/delete business info in the site.
 
 ## Review
-* Anyone goes to Eat! can see reviews for each business.
+* Anyone goes to Eat! can see reviews for each restaurant and see look inside.
 * Only signed in user can write reviews.
 * Only user who wrote review can edit/delete reviews.
 
