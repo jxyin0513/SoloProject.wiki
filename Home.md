@@ -2,4 +2,7 @@
 
 ## [Feature List](https://github.com/jxyin0513/SoloProject/wiki/Feature-List)
 
-## Database Diagram
+   List of features of the site.
+
+## [Database Diagram](https://github.com/jxyin0513/SoloProject/wiki/DataBase-Schema)
+   Schema of Database PostgresQL
