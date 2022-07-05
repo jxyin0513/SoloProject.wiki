@@ -4,7 +4,6 @@
 ```
 store = {
     session: {},
-
     reviews: {
         reviewId: {
                   reviewData,
