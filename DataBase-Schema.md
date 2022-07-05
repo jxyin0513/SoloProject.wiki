@@ -1,4 +1,4 @@
 # DataBase Schema
 
-<img width="1190" alt="Screen Shot 2022-07-04 at 11 05 22 PM" src="https://user-images.githubusercontent.com/101522265/177241490-20a4f930-de5c-4978-ba14-e50354c8dabe.png">
+<img width="1195" alt="Screen Shot 2022-07-05 at 4 07 47 AM" src="https://user-images.githubusercontent.com/101522265/177280998-095b78a4-5296-4f8f-873a-cc7a38664ee2.png">
 
