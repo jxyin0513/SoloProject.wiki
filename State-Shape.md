@@ -4,23 +4,16 @@
 ```
 store = {
     session: {},
-    businessDetail: {
-        businessId: {
-                businessData,
-                user: {userData for business owner},
-                reviews: {
-                    reviewId: {
-                            reviewData,
-                            user: {userData of author}
-                    },
-                    optionalOrderedList: []
-                }
-        }
+
+    reviews: {
+        reviewId: {
+                  reviewData,
+         },
+        optionalOrderedList: []
     },
     allBusinesses: {
         businessId: {
-            businessData,
-            user: {userData for business owner}
+            businessData
         },
         optionalOrderedList: []
     }
